@@ -1,5 +1,7 @@
 # SME Landing Page Template
 
+**Live demo:** [https://poymtechsolution.github.io/sme-landing-page-template/](https://poymtechsolution.github.io/sme-landing-page-template/)
+
 A mobile-first, one-page website template for Nigerian small businesses — built by POYMTECHSolution in Ilorin.
 
 ## What it includes
